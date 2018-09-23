@@ -1,0 +1,1 @@
+See [contributing.md](https://github.com/stIncMale/idenator/blob/master/contributing.md).
