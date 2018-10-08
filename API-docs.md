@@ -1,1 +1,1 @@
-* [current](https://stincmale.github.io/idenator/apidocs/current/index.html?overview-summary.html)
+* [current](https://stincmale.github.io/idenator/apidocs/current/index.html)
