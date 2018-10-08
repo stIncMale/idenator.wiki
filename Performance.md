@@ -1,5 +1,11 @@
 You can run the performance tests yourself, see [Contributor Guide](https://github.com/stIncMale/idenator/blob/master/contributing.md) for details.
 
+The measurements provided here were done in the following environment:
+
+JDK | OS | Number of processors
+--- | --- | ---
+OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4
+
 <sub>Test name (1)</sub> \ <sup>Number of threads (2)</sup> | 1, `+` / `-` | 4, `+` / `-` | 32, `+` / `-`
 --- | --- | --- | ---
 concurrentNoSleepBigLo, ops/μs| 112.4 | 50.9 | 51.9
