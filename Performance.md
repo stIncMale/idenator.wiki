@@ -42,6 +42,6 @@ synchronized1SleepSmallLo | 0.71 | 0.70 |
 synchronized2NoSleepBigLo | 23 | 23 |
 synchronized2NoSleepSmallLo | 23 | 23 |
 synchronized2SleepBigLo | 18 | 17 |
-synchronized2SleepSmallLo | 0.79 | 0.70 |
+synchronized2SleepSmallLo | 0.83 | 0.83 |
 
 <sup>(1)</sup> bigLo = 1000_000, smallLo = 10_000; delay while generating a new _hi_ value is 10 ± 2 ms.
