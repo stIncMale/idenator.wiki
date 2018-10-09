@@ -6,13 +6,13 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 | OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4 |
 
 # Baseline
-| <sub>Test</sub> \ <sup>Threads</sup> | 1 | 4 | 32 |
+| <sub>Test (units: MM ops/s)</sub> \ <sup>Threads</sup> | 1 | 4 | 32 |
 | --- | --- | --- | --- |
-| synchronizedIncrement `-XX:-UseBiasedLocking`, MM ops/s | 55 | 18 | 18 |
-| synchronizedIncrement, MM ops/s | 237 | 20 | 21 |
-| reentrantRWLockIncrement, MM ops/s | 58 | 32 | 31 |
-| stampedLockIncrement, MM ops/s | 61 | 43 | 42 |
-| atomicIncrement, MM ops/s | 145 | 51 | 51 |
+| synchronizedIncrement `-XX:-UseBiasedLocking` | 55 | 18 | 18 |
+| synchronizedIncrement | 237 | 20 | 21 |
+| reentrantRWLockIncrement | 58 | 32 | 31 |
+| stampedLockIncrement | 61 | 43 | 42 |
+| atomicIncrement | 145 | 51 | 51 |
 
 # Implementations
 ## [`AbstractHiLoLongIdGenerator`](https://stincmale.github.io/idenator/apidocs/current/stincmale.idenator/stincmale/idenator/AbstractHiLoLongIdGenerator.html)
