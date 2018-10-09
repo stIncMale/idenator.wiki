@@ -1,10 +1,20 @@
 You can run the performance tests yourself, see [Contributor Guide](https://github.com/stIncMale/idenator/blob/master/contributing.md) for details.
 
-The measurements provided here were done in the following environment:
+# Test environment
+| JDK | OS | Number of processors |
+| --- | --- | --- |
+| OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4 |
 
-JDK | OS | Number of processors
---- | --- | ---
-OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4
+# Baseline
+| <sub>Test name</sub> \ <sup>Number of threads (2)</sup> | 1, `+` / `-` | 4, `+` / `-` | 32, `+` / `-` |
+| --- | --- | --- | --- |
+| atomicIncrement, MM ops/s | 144.598 ± 0.092 / 142.851 ± 0.133 | 50.951 ± 0.102 / 50.731 ± 0.152 | 51.450 ± 0.362 / 51.565 ± 0.531 |
+| reentrantRWLockIncrement, MM ops/s | 57.730 ± 0.135 / 56.996 ± 0.167 | 31.564 ± 1.192 / 30.005 ± 0.735 | 30.996 ± 1.320 / 29.241 ± 0.975 |
+| stampedLockIncrement, MM ops/s | 60.644 ± 0.031 / 59.949 ± 0.051 | 42.525 ± 2.864 / 45.727 ± 1.053 | 41.855 ± 2.734 / 43.148 ± 2.877 |
+| synchronizedIncrement, MM ops/s | 237.312 ± 5.474 / 54.542 ± 0.157 | 20.369 ± 0.046 / 18.035 ± 0.111 | 20.679 ± 0.144 / 18.200 ± 0.078 |
+
+
+
 
 <sub>Test name (1)</sub> \ <sup>Number of threads (2)</sup> | 1, `+` / `-` | 4, `+` / `-` | 32, `+` / `-`
 --- | --- | --- | ---
