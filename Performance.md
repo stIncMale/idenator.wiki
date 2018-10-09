@@ -30,7 +30,7 @@ optimistic2SleepSmallLo | 0.72 | 0.69 |
 stampedLock1NoSleepBigLo | 51 | 52 |
 stampedLock1NoSleepSmallLo | 41 | 43 |
 stampedLock1SleepBigLo | 26 | 31 |
-stampedLock1SleepSmallLo | 0.70 | 1.42 ± 1.19 |
+stampedLock1SleepSmallLo | 0.70 | 1.42 ± 1.19 highly unstable |
 stampedLock2NoSleepBigLo | 36 | 42 |
 stampedLock2NoSleepSmallLo | 35 | 43 |
 stampedLock2SleepBigLo | 26 | 26 |
