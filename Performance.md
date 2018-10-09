@@ -44,6 +44,4 @@ synchronized2NoSleepSmallLo, MM ops/s | 22.492 ± 0.109 | 22.965 ± 0.180 |
 synchronized2SleepBigLo, MM ops/s | 16.374 ± 0.552 | 17.320 ± 0.314 |
 synchronized2SleepSmallLo, MM ops/s | 0.676 ± 0.010 | 0.687 ± 0.014 |
 
-***
-
 <sup>(1)</sup> bigLo = 1000_000, smallLo = 10_000
