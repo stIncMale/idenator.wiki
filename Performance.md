@@ -6,7 +6,7 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 | OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4 |
 
 # Baseline
-| <sub>Test name</sub> \ <sup>Number of threads (2)</sup> | 1, `+` / `-` | 4, `+` / `-` | 32, `+` / `-` |
+| <sub>Test</sub> \ <sup>Threads, options (2)</sup> | 1, `+` / `-` | 4, `+` / `-` | 32, `+` / `-` |
 | --- | --- | --- | --- |
 | atomicIncrement, MM ops/s | 144.598 ± 0.092 / 142.851 ± 0.133 | 50.951 ± 0.102 / 50.731 ± 0.152 | 51.450 ± 0.362 / 51.565 ± 0.531 |
 | reentrantRWLockIncrement, MM ops/s | 57.730 ± 0.135 / 56.996 ± 0.167 | 31.564 ± 1.192 / 30.005 ± 0.735 | 30.996 ± 1.320 / 29.241 ± 0.975 |
