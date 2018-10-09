@@ -19,29 +19,29 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 
 | <sub>Test (1), MM ops/s</sub> \ <sup>Threads</sup> | 4 | 32 |
 | --- | --- | --- |
-optimistic1NoSleepBigLo | 42.931 ± 4.648 | 40.754 ± 3.630 |
-optimistic1NoSleepSmallLo | 42.740 ± 4.679 | 44.078 ± 4.007 |
-optimistic1SleepBigLo | 29.812 ± 0.441 | 30.557 ± 1.346 |
-optimistic1SleepSmallLo | 0.699 ± 0.012 | 0.762 ± 0.012 |
-optimistic2NoSleepBigLo | 47.075 ± 4.051 | 40.380 ± 3.893 |
-optimistic2NoSleepSmallLo | 42.670 ± 4.751 | 39.056 ± 4.367 |
-optimistic2SleepBigLo | 29.936 ± 0.374 | 30.982 ± 1.302 |
-optimistic2SleepSmallLo | 0.697 ± 0.012 | 0.741 ± 0.020 |
-stampedLock1NoSleepBigLo | 50.601 ± 0.266 | 51.130 ± 0.648 |
-stampedLock1NoSleepSmallLo | 38.114 ± 4.147 | 46.473 ± 3.965 |
-stampedLock1SleepBigLo | 24.856 ± 1.492 | 34.871 ± 9.246 |
-stampedLock1SleepSmallLo | 0.683 ± 0.014 | 0.691 ± 0.023 |
-stampedLock2NoSleepBigLo | 50.854 ± 0.112 | 47.349 ± 4.067 |
-stampedLock2NoSleepSmallLo | 42.460 ± 4.811 | 48.208 ± 4.896 |
-stampedLock2SleepBigLo | 26.453 ± 1.763 | 24.106 ± 1.759 |
-stampedLock2SleepSmallLo | 0.675 ± 0.011 | 0.664 ± 0.021 |
-synchronized1NoSleepBigLo | 21.186 ± 0.611 | 22.639 ± 0.153 |
-synchronized1NoSleepSmallLo | 21.866 ± 0.217 | 22.323 ± 0.128 |
-synchronized1SleepBigLo | 16.524 ± 0.236 | 17.160 ± 0.242 |
-synchronized1SleepSmallLo | 0.682 ± 0.011 | 0.689 ± 0.011 |
-synchronized2NoSleepBigLo | 22.828 ± 0.174 | 22.886 ± 0.269 |
-synchronized2NoSleepSmallLo | 22.492 ± 0.109 | 22.965 ± 0.180 |
-synchronized2SleepBigLo | 16.374 ± 0.552 | 17.320 ± 0.314 |
-synchronized2SleepSmallLo | 0.676 ± 0.010 | 0.687 ± 0.014 |
+optimistic1NoSleepBigLo | 42 | 40 |
+optimistic1NoSleepSmallLo | 44 | 50 |
+optimistic1SleepBigLo | 30 | 31 |
+optimistic1SleepSmallLo | 0.72 | 079 |
+optimistic2NoSleepBigLo | 41 | 47 |
+optimistic2NoSleepSmallLo | 41 | 47 |
+optimistic2SleepBigLo | 30 | 30 |
+optimistic2SleepSmallLo | 0.72 | 0.69 |
+stampedLock1NoSleepBigLo | 51 | 52 |
+stampedLock1NoSleepSmallLo | 41 | 43 |
+stampedLock1SleepBigLo | 26 | 31 |
+stampedLock1SleepSmallLo | 0.70 | 1.42 |
+stampedLock2NoSleepBigLo | 36 | 42 |
+stampedLock2NoSleepSmallLo | 35 | 43 |
+stampedLock2SleepBigLo | 26 | 26 |
+stampedLock2SleepSmallLo | 0.71 | 0.71 |
+synchronized1NoSleepBigLo | 22 | 23 |
+synchronized1NoSleepSmallLo | 22 | 23 |
+synchronized1SleepBigLo | 15 | 17 |
+synchronized1SleepSmallLo | 0.71 | 0.70 |
+synchronized2NoSleepBigLo | 23 | 23 |
+synchronized2NoSleepSmallLo | 23 | 23 |
+synchronized2SleepBigLo | 18 | 17 |
+synchronized2SleepSmallLo | 0.79 | 0.70 |
 
 <sup>(1)</sup> bigLo = 1000_000, smallLo = 10_000; delay while generating a new _hi_ value is 10 ± 2 ms.
