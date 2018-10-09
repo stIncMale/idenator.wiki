@@ -11,7 +11,7 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 | atomicIncrement, MM ops/s | 144.598 ± 0.092 | 50.951 ± 0.102 | 51.450 ± 0.362 |
 | reentrantRWLockIncrement, MM ops/s | 57.730 ± 0.135 | 31.564 ± 1.192 | 30.996 ± 1.320 |
 | stampedLockIncrement, MM ops/s | 60.644 ± 0.031 | 42.525 ± 2.864 | 41.855 ± 2.734 |
-| synchronizedIncrement `-XX:+UseBiasedLocking`, MM ops/s | 237.312 ± 5.474 | 20.369 ± 0.046 | 20.679 ± 0.144 |
+| synchronizedIncrement, MM ops/s | 237.312 ± 5.474 | 20.369 ± 0.046 | 20.679 ± 0.144 |
 | synchronizedIncrement `-XX:-UseBiasedLocking`, MM ops/s | 54.542 ± 0.157 | 18.035 ± 0.111 | 18.200 ± 0.078 |
 
 # Implementations
