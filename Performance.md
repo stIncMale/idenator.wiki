@@ -22,7 +22,7 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 optimistic1NoSleepBigLo | 42 | 40 |
 optimistic1NoSleepSmallLo | 44 | 50 |
 optimistic1SleepBigLo | 30 | 31 |
-optimistic1SleepSmallLo | 0.72 | 079 |
+optimistic1SleepSmallLo | 0.72 | 0.79 |
 optimistic2NoSleepBigLo | 41 | 47 |
 optimistic2NoSleepSmallLo | 41 | 47 |
 optimistic2SleepBigLo | 30 | 30 |
