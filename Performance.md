@@ -17,7 +17,7 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 # Implementations
 ## [`AbstractHiLoLongIdGenerator`](https://stincmale.github.io/idenator/apidocs/current/stincmale.idenator/stincmale/idenator/AbstractHiLoLongIdGenerator.html)
 
-| <sub>Test (1)</sub> \ <sup>Threads</sup> | 1 | 4 | 32 |
+| <sub>Test (1)</sub> \ <sup>Threads</sup> | 1--- | 4--- | 3--- |
 | --- | --- | --- | --- |
 optimistic1NoSleepBigLo, MM ops/s | 113.736 ± 0.094 | 42.931 ± 4.648 | 40.754 ± 3.630 |
 optimistic1NoSleepSmallLo, MM ops/s | 113.562 ± 0.592 | 42.740 ± 4.679 | 44.078 ± 4.007 |
