@@ -17,9 +17,9 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 # [`ConcurrentTwoPhaseLongIdGenerator.next`](https://github.com/stIncMale/idenator/blob/master/performance-tests/src/test/java/stincmale/idenator/performance/LongIdGeneratorPerformanceTest.java)
 | <sub>Test (1), MM ops/s</sub> \ <sup>Threads</sup> | 1 | 4 | 32 |
 | --- | --- | --- | --- |
-smallLo | ? | 43 | 44 |
-bigLo | ? | 43 | 44 |
-smallLoSleep | ? | ? | 0.85 |
-bigLoSleep | ? | 31 | 31 |
+smallLo | 110 | 43 | 44 |
+bigLo | 110 | 43 | 44 |
+smallLoSleep | 0.86 | 0.85 | 0.85 |
+bigLoSleep | 49 | 31 | 31 |
 
 <sup>(1)</sup> smallLo = 10_000, bigLo = 1000_000; sleep while generating a new `hi` value is [9-10ms on average](https://github.com/stIncMale/idenator/blob/master/performance-tests/src/test/java/stincmale/idenator/performance/EphemeralStrictlyIncreasingHiGeneratorPerformanceTest.java).
