@@ -3,7 +3,7 @@ You can run the performance tests yourself, see [Contributor Guide](https://gith
 ## Test environment
 | JDK | OS | Number of processors |
 | --- | --- | --- |
-| OpenJDK 11+28 | macOS 10.13.6 x86_64 | 4 |
+| OpenJDK 11+28 (build by Oracle from https://jdk.java.net/11/) | macOS 10.13.6 x86_64 | 4 |
 
 ## Baseline ([`long` counter increment throughput](https://github.com/stIncMale/idenator/blob/master/performance-tests/src/test/java/stincmale/idenator/performance/BaselinePerformanceTest.java))
 | <sub>Test, MM ops/s</sub> \ <sup>Threads</sup> | 1 | 4 | 32 |
