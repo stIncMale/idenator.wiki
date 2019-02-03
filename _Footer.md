@@ -1,4 +1,4 @@
-Copyright 2018 [Valiantsin Kavalenka](https://sites.google.com/site/aboutmale/)
+Copyright 2018-2019 [Valiantsin Kavalenka](https://sites.google.com/site/aboutmale/)
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this project except in compliance with the License.
